@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KP Stellar Prime: AI Astrology — Official Website</title>
+  <meta name="description" content="KP Stellar Prime: AI Astrology — Precision Krishnamurti Paddhati (KP) Stellar Astrology app in 10 languages with Placidus 12 Bhava Cusps, Mandi, 4th Sub-Lord, Planet &amp; Bhava Strong Links, Agam/Puram Strength Graph, KP 200-Point Marriage Matching, 5-Level Dasa, Live Panchangam &amp; Muhurtha, Numerology, 9 Free AI Engines &amp; A4 PDF Reports." />
+  <meta name="keywords" content="KP Stellar Prime, AI Astrology, KP Astrology, Krishnamurti Paddhati, Tamil Astrology, Placidus Bhava Cusps, 4th Sub Lord, KP Marriage Matching, Agam Puram Graph, Live Panchangam, Muhurtha, Numerology, Offline Astrology App" />
+  <meta name="author" content="KP Stellar Prime" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#043D2E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KP Stellar Prime: AI Astrology — Official Website" />
+  <meta property="og:description" content="Precision KP Stellar Astrology in 10 languages: 12 Placidus Cusps (4th Sub-Lord), Mandi, Agam/Puram Strength Graph, KP 200-Point Marriage Matching, Live Panchangam, 9 Free AI Engines &amp; A4 Color PDFs. 100% Offline &amp; Zero Ads." />
+  <meta property="og:image" content="./feature_graphic_1024x500.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KP Stellar Prime: AI Astrology" />
+  <meta name="twitter:description" content="Complete offline KP Stellar Astrology app in 10 languages with 4th Sub-Lord precision, Agam/Puram Graphs, KP 200-Point Marriage Matching &amp; A4 PDFs." />
+  <meta name="twitter:image" content="./feature_graphic_1024x500.png" />
+  <link rel="icon" type="image/png" href="./app_icon_512.png" />
+  <link rel="apple-touch-icon" href="./app_icon_512.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "KP Stellar Prime: AI Astrology",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Android 8.0+",
+    "softwareVersion": "1.1.0",
+    "inLanguage": ["ta", "en", "hi", "mr", "gu", "bn", "te", "kn", "ml", "pa"],
+    "description": "Precision Krishnamurti Paddhati (KP) Stellar Astrology Android app featuring 12 Placidus Bhava Cusps up to 4th Sub-Lord, Mandi, Planet & Bhava Relationships, Agam/Puram Strength Graphs, KP 200-Point Marriage Matching + 11 Porutham & Sevvai/Dasa Sandhi Dosha Audit, 5-Level Vimshottari Dasa, Sunrise-Exact Start/End Panchangam, 16-Slot Gowri & 30-Day Purpose Muhurtha Finder, 7-Varga Shadbala & 337 Ashtakavarga, Numerology, 9 Free AI Engines, Update-Safe SQLite Vault, and 20-Page Full-Color A4 PDF Reports with Daily Transit Analysis.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "KP Stellar Prime",
+      "email": "kpstellarprime@gmail.com",
+      "telephone": "+917639516779"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --emerald-950: #021C16;
+      --emerald-900: #043D2E;
+      --emerald-800: #065F46;
+      --emerald-700: #047857;
+      --gold-600: #B58918;
+      --gold-500: #C89B1E;
+      --gold-300: #F3DC92;
+      --gold-100: #FDF6DF;
+      --bg: #F4FAF6;
+      --card: #FFFFFF;
+      --ink: #08241C;
+      --muted: #45655B;
+      --border: rgba(200, 155, 30, 0.38);
+      --shadow: 0 12px 32px rgba(4, 61, 46, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Nirmala UI", "Latha", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Sticky Royal Nav */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(2, 28, 22, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid rgba(200, 155, 30, 0.55);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1.5px solid var(--gold-500);
+      object-fit: cover;
+      background: var(--emerald-950);
+    }
+    .brand-text strong {
+      display: block;
+      color: #FFFFFF;
+      font-size: 15.5px;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+    .brand-text span {
+      display: block;
+      color: var(--gold-300);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 8px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-links a:hover {
+      background: rgba(243, 220, 146, 0.14);
+      color: var(--gold-300);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(200, 155, 30, 0.65);
+      border-radius: 20px;
+      padding: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F, #B58918);
+      color: #06291F;
+    }
+
+    /* Cosmic Emerald Hero */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 78% 35%, rgba(200, 155, 30, 0.20), transparent 46%),
+                  linear-gradient(135deg, var(--emerald-950) 0%, var(--emerald-900) 52%, var(--emerald-800) 100%);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--gold-500);
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 14% 22%, rgba(243, 220, 146, 0.45), transparent),
+        radial-gradient(1.5px 1.5px at 36% 74%, rgba(243, 220, 146, 0.35), transparent),
+        radial-gradient(2px 2px at 64% 18%, rgba(243, 220, 146, 0.45), transparent),
+        radial-gradient(1.5px 1.5px at 88% 68%, rgba(243, 220, 146, 0.35), transparent);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 52px 18px 56px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 24px;
+      background: rgba(0, 0, 0, 0.30);
+      border: 1px solid rgba(243, 220, 146, 0.55);
+      color: var(--gold-300);
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.4vw, 44px);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+      margin-bottom: 10px;
+    }
+    .hero h1 span {
+      color: var(--gold-300);
+    }
+    .hero-sub {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.90);
+      max-width: 610px;
+      margin-bottom: 20px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .hero-pill {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(243, 220, 146, 0.42);
+      color: var(--gold-100);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #FDF3CC 0%, #DFBA4F 50%, #B58918 100%);
+      color: #06291F;
+      font-size: 14.5px;
+      font-weight: 900;
+      box-shadow: 0 8px 24px rgba(200, 155, 30, 0.34);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(200, 155, 30, 0.45);
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1.5px solid rgba(243, 220, 146, 0.72);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 800;
+      transition: background 0.18s;
+    }
+    .btn-outline:hover {
+      background: rgba(243, 220, 146, 0.16);
+    }
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .emblem-ring {
+      position: relative;
+      width: 240px;
+      height: 240px;
+      display: grid;
+      place-items: center;
+    }
+    .emblem-ring::before {
+      content: "";
+      position: absolute;
+      inset: -14px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(243, 220, 146, 0.45);
+      animation: spinSlow 45s linear infinite;
+    }
+    .emblem-ring img {
+      width: 204px;
+      height: 204px;
+      border-radius: 42px;
+      border: 3px solid var(--gold-500);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.50), 0 0 36px rgba(200, 155, 30, 0.30);
+      object-fit: cover;
+      background: var(--emerald-950);
+    }
+    .version-chip {
+      margin-top: 16px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid rgba(200, 155, 30, 0.55);
+      color: var(--gold-300);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Section Commons */
+    section.block {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 52px 18px 12px;
+    }
+    .sec-head {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .sec-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 16px;
+      background: #E4F4EC;
+      border: 1px solid var(--border);
+      color: var(--emerald-900);
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .sec-head h2 {
+      font-size: clamp(22px, 3.2vw, 30px);
+      font-weight: 900;
+      color: var(--emerald-900);
+      margin-bottom: 6px;
+    }
+    .sec-head p {
+      color: var(--muted);
+      font-size: 14.5px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Feature Banner Preview */
+    .banner-showcase {
+      margin-top: 16px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid var(--gold-500);
+      box-shadow: var(--shadow);
+      background: var(--emerald-950);
+    }
+    .banner-showcase img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 15px;
+    }
+    .feat-card {
+      background: var(--card);
+      border: 1.2px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 4px 18px rgba(4, 61, 46, 0.05);
+      transition: transform 0.18s, border-color 0.18s;
+    }
+    .feat-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-500);
+    }
+    .feat-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--emerald-900), var(--emerald-700));
+      color: var(--gold-300);
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+      font-weight: 900;
+      margin-bottom: 11px;
+      border: 1px solid rgba(200, 155, 30, 0.55);
+    }
+    .feat-card h3 {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--emerald-900);
+      margin-bottom: 5px;
+    }
+    .feat-card p {
+      font-size: 13.3px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* 10 Languages Band */
+    .lang-card {
+      background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900), var(--emerald-800));
+      color: #FFFFFF;
+      border-radius: 20px;
+      border: 1.5px solid var(--gold-500);
+      padding: 30px 22px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .lang-card h2 {
+      font-size: clamp(20px, 3vw, 27px);
+      font-weight: 900;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .lang-card p {
+      color: var(--gold-300);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    .lang-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+    }
+    .lang-pill {
+      padding: 8px 16px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(243, 220, 146, 0.55);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+    .lang-pill small {
+      color: var(--gold-300);
+      font-weight: 700;
+      margin-left: 4px;
+    }
+
+    /* Luxury Cosmic 8-Screenshot Showcase */
+    .ss-showcase-wrap {
+      position: relative;
+      background: radial-gradient(circle at 85% 15%, rgba(212, 166, 42, 0.20), transparent 44%),
+                  radial-gradient(circle at 12% 88%, rgba(16, 185, 129, 0.16), transparent 42%),
+                  linear-gradient(155deg, #021B15 0%, #04392B 52%, #054E3B 100%);
+      border: 1.8px solid rgba(212, 166, 42, 0.68);
+      border-radius: 26px;
+      padding: 34px 24px 32px;
+      box-shadow: 0 22px 54px rgba(2, 28, 22, 0.24);
+      overflow: hidden;
+    }
+    .ss-showcase-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(1.6px 1.6px at 8% 14%, rgba(243, 220, 146, 0.55), transparent),
+        radial-gradient(1.4px 1.4px at 26% 82%, rgba(243, 220, 146, 0.35), transparent),
+        radial-gradient(2px 2px at 74% 12%, rgba(243, 220, 146, 0.45), transparent),
+        radial-gradient(1.5px 1.5px at 92% 72%, rgba(243, 220, 146, 0.42), transparent);
+      pointer-events: none;
+    }
+    .ss-showcase-wrap > * { position: relative; z-index: 1; }
+    .ss-showcase-head { text-align: center; margin-bottom: 24px; }
+    .ss-showcase-head .sec-tag {
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F, #B58918);
+      color: #06291F;
+      border: none;
+      box-shadow: 0 4px 14px rgba(200, 155, 30, 0.35);
+    }
+    .ss-showcase-head h2 {
+      color: #FFFFFF;
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 900;
+      margin: 10px 0 6px;
+    }
+    .ss-showcase-head p {
+      color: var(--gold-300);
+      font-size: 14.5px;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* Interactive Spotlight Featured Stage */
+    .ss-spotlight {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 28px;
+      align-items: center;
+      background: rgba(2, 22, 17, 0.62);
+      border: 1.4px solid rgba(243, 220, 146, 0.45);
+      border-radius: 22px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+    }
+    .spot-phone {
+      position: relative;
+      border-radius: 20px;
+      padding: 6px;
+      background: linear-gradient(145deg, #F6E299, #C89B1E, #7A5A0B);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.48), 0 0 28px rgba(212, 166, 42, 0.24);
+      cursor: pointer;
+      transition: transform 0.25s;
+    }
+    .spot-phone:hover { transform: scale(1.02); }
+    .spot-phone img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 15px;
+      background: #021C16;
+    }
+    .spot-info { color: #FFFFFF; }
+    .spot-top-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .spot-badge {
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F);
+      color: #06291F;
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+    }
+    .spot-counter {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--gold-300);
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(243, 220, 146, 0.35);
+      padding: 3px 10px;
+      border-radius: 16px;
+    }
+    .spot-info h3 {
+      font-size: clamp(20px, 2.6vw, 27px);
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .spot-desc {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 14.5px;
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+    .spot-points {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px 14px;
+      margin-bottom: 18px;
+    }
+    .spot-points li {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-100);
+      padding-left: 20px;
+      position: relative;
+    }
+    .spot-points li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold-300);
+    }
+    .spot-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .spot-btn {
+      border: 1.3px solid rgba(243, 220, 146, 0.65);
+      background: rgba(255, 255, 255, 0.10);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .spot-btn:hover { background: var(--gold-500); color: #06291F; border-color: var(--gold-300); }
+    .spot-btn-gold {
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F, #B58918);
+      color: #06291F;
+      border: none;
+      font-weight: 900;
+    }
+
+    /* Filter Pills */
+    .ss-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .ss-filter-btn {
+      border: 1.2px solid rgba(243, 220, 146, 0.42);
+      background: rgba(0, 0, 0, 0.28);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 22px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .ss-filter-btn:hover { border-color: var(--gold-300); color: var(--gold-300); }
+    .ss-filter-btn.active {
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F, #B58918);
+      color: #06291F;
+      border-color: transparent;
+      box-shadow: 0 4px 14px rgba(212, 166, 42, 0.35);
+    }
+
+    /* 8-Screenshot Luxury Gallery Grid (4x2 Desktop / 2x4 Mobile) */
+    .ss-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 960px) {
+      .ss-spotlight { grid-template-columns: 1fr; text-align: center; padding: 18px 16px; }
+      .spot-phone { max-width: 240px; margin: 0 auto; }
+      .spot-top-row, .spot-controls { justify-content: center; }
+      .spot-points { text-align: left; }
+      .ss-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .ss-showcase-wrap { padding: 24px 14px 22px; border-radius: 20px; }
+    }
+    .ss-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.11), rgba(2, 22, 17, 0.85));
+      border: 1.4px solid rgba(212, 166, 42, 0.48);
+      border-radius: 18px;
+      padding: 8px 8px 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+      cursor: pointer;
+      transition: transform 0.24s cubic-bezier(.2,.8,.2,1), box-shadow 0.24s, border-color 0.24s;
+    }
+    .ss-card.is-hidden { display: none; }
+    .ss-card.is-active-spot {
+      border-color: #F6E299;
+      box-shadow: 0 0 0 2px rgba(246, 226, 153, 0.55), 0 16px 36px rgba(212, 166, 42, 0.30);
+    }
+    .ss-card:hover {
+      transform: translateY(-6px) scale(1.015);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45), 0 0 22px rgba(212, 166, 42, 0.30);
+      border-color: var(--gold-300);
+    }
+    .ss-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 2px 3px 7px;
+    }
+    .ss-media {
+      position: relative;
+      border-radius: 13px;
+      overflow: hidden;
+      background: #021C16;
+      border: 1px solid rgba(212, 166, 42, 0.35);
+    }
+    .ss-num {
+      background: rgba(2, 24, 18, 0.92);
+      color: var(--gold-300);
+      border: 1px solid var(--gold-500);
+      font-size: 10.5px;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+    .ss-tag {
+      background: linear-gradient(135deg, #FDF3CC, #DFBA4F);
+      color: #06291F;
+      font-size: 9.8px;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+    .ss-zoom-hint {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      z-index: 3;
+      background: rgba(2, 24, 18, 0.86);
+      color: #FFFFFF;
+      border: 1px solid rgba(243, 220, 146, 0.6);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 10px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: all 0.2s;
+    }
+    .ss-card:hover .ss-zoom-hint { opacity: 1; transform: translateY(0); }
+    .ss-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.35s;
+    }
+    .ss-card:hover img { transform: scale(1.025); }
+    .ss-cap {
+      text-align: center;
+      font-size: 12.8px;
+      font-weight: 900;
+      color: #FFFFFF;
+      padding: 10px 4px 2px;
+      line-height: 1.3;
+    }
+    .ss-sub {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold-300);
+      padding: 0 4px;
+      line-height: 1.3;
+    }
+
+    /* Privacy & Support Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1.3px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 22px;
+      box-shadow: 0 6px 22px rgba(4, 61, 46, 0.06);
+    }
+    .panel h3 {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--emerald-900);
+      border-left: 4px solid var(--gold-500);
+      padding-left: 10px;
+      margin-bottom: 12px;
+    }
+    .check-list {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+    .check-list li {
+      padding: 5px 0 5px 24px;
+      position: relative;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .check-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: var(--emerald-700);
+      font-weight: 900;
+    }
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: #F0F9F4;
+      border: 1px solid rgba(4, 61, 46, 0.16);
+      margin-bottom: 10px;
+    }
+    .contact-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .contact-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--emerald-900);
+      color: var(--gold-300);
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .contact-info small {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+    .contact-info a {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: var(--emerald-900);
+      word-break: break-all;
+    }
+    .copy-btn {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--emerald-900);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .copy-btn:hover { background: var(--gold-100); }
+
+    /* Footer */
+    footer {
+      margin-top: 56px;
+      background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900));
+      color: rgba(255, 255, 255, 0.88);
+      border-top: 3px solid var(--gold-500);
+      padding: 32px 18px 36px;
+      text-align: center;
+    }
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 12px 0 14px;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+    .footer-links a {
+      color: var(--gold-300);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .disclaimer-line {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 10px;
+    }
+    .copy-line {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--gold-100);
+    }
+
+    /* Interactive Lightbox with Prev / Next Navigation */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(2, 16, 12, 0.93);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      max-width: 96vw;
+    }
+    .lightbox img {
+      max-height: 84vh;
+      max-width: 82vw;
+      border-radius: 16px;
+      border: 2px solid var(--gold-500);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    }
+    .lightbox-nav {
+      border: 1.5px solid var(--gold-300);
+      background: rgba(4, 61, 46, 0.92);
+      color: var(--gold-300);
+      font-size: 24px;
+      font-weight: 900;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: background 0.18s, transform 0.18s;
+    }
+    .lightbox-nav:hover { background: var(--gold-500); color: #06291F; transform: scale(1.06); }
+    .lightbox-meta {
+      color: var(--gold-100);
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+    }
+    .lightbox-meta span {
+      color: var(--gold-300);
+      margin-right: 8px;
+    }
+    .lightbox-thumbs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      max-width: 94vw;
+      padding: 4px 6px;
+    }
+    .lb-thumb {
+      width: 44px;
+      height: 76px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      opacity: 0.62;
+      cursor: pointer;
+      transition: all 0.18s;
+      flex-shrink: 0;
+    }
+    .lb-thumb.active, .lb-thumb:hover {
+      border-color: var(--gold-300);
+      opacity: 1;
+      transform: translateY(-2px);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      border: 1.5px solid var(--gold-300);
+      background: var(--emerald-900);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 900;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    /* Language visibility */
+    body.lang-en .ta-only { display: none !important; }
+    body.lang-ta .en-only { display: none !important; }
+
+    @media (max-width: 820px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 36px 16px 40px;
+      }
+      .hero-sub { margin-left: auto; margin-right: auto; }
+      .pill-row, .cta-row { justify-content: center; }
+      .nav-links a.hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body class="lang-en">
+
+  <!-- Sticky Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <img src="./app_icon_512.png" alt="KP Stellar Prime Logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <strong>KP Stellar Prime: AI Astrology</strong>
+          <span class="en-only">Precision KP Stellar Astrology • 10 Languages</span>
+          <span class="ta-only">உயர்கணித கே.பி சார ஜோதிடம் • 10 மொழிகள்</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#features" class="hide-sm"><span class="en-only">Features</span><span class="ta-only">சிறப்பம்சங்கள்</span></a>
+        <a href="#languages" class="hide-sm"><span class="en-only">10 Languages</span><span class="ta-only">10 மொழிகள்</span></a>
+        <a href="#screenshots" class="hide-sm"><span class="en-only">Preview</span><span class="ta-only">காட்சி</span></a>
+        <a href="#support"><span class="en-only">Support</span><span class="ta-only">தொடர்பு</span></a>
+        <a href="./privacy_policy.html"><span class="en-only">Privacy Policy</span><span class="ta-only">தனியுரிமை</span></a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+          <button type="button" class="lang-btn" id="btnTa" onclick="setLang('ta')">தமிழ்</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="kicker">
+          <span>✦</span>
+          <span class="en-only">Official Launch Portal • Android App</span>
+          <span class="ta-only">ஸ்ரீ உச்சிஷ்ட மகா கணபதி துணை • அதிகாரப்பூர்வ இணையதளம்</span>
+        </div>
+        <h1>KP Stellar Prime: <span>AI Astrology</span></h1>
+        <p class="hero-sub en-only">
+          A complete, high-precision Krishnamurti Paddhati (KP) Stellar Astrology app crafted for professional astrologers, learners, and enthusiasts — featuring 12 Placidus Bhava Cusps, Mandi, 4th Sub-Lord, 5-Level Vimshottari Dasa, Live Panchangam &amp; Muhurtha, Offline AI Insights, and Full-Color A4 PDF Reports.
+        </p>
+        <p class="hero-sub ta-only">
+          ஜோதிடர்கள் மற்றும் ஜோதிட ஆர்வலர்களுக்காக உருவாக்கப்பட்ட முழுமையான, உயர்கணித கே.பி (KP Stellar) சார ஜோதிடச் செயலி — பிளாசிடஸ் 12 பாவ முனைகள், மாந்தி &amp; 4உ துல்லியம், 5-நிலை தசா புக்தி, நேரடி பஞ்சாங்கம் &amp; முகூர்த்தம், Offline AI பலன்கள் மற்றும் A4 வண்ண PDF அறிக்கைகளுடன்.
+        </p>
+        <div class="pill-row">
+          <span class="hero-pill">10 Languages</span>
+          <span class="hero-pill">9 Free AI Engines</span>
+          <span class="hero-pill">Live Panchangam</span>
+          <span class="hero-pill">A4 Color PDF</span>
+          <span class="hero-pill">Zero Ads • Privacy First</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn-gold" href="https://play.google.com/store/apps/details?id=com.kpstellarprime.astrology" target="_blank" rel="noopener">
+            <span>▶</span>
+            <span class="en-only">Get it on Google Play</span>
+            <span class="ta-only">Google Play-இல் பதிவிறக்கவும்</span>
+          </a>
+          <a class="btn-outline" href="./privacy_policy.html">
+            <span class="en-only">Privacy Policy &amp; Terms</span>
+            <span class="ta-only">தனியுரிமைக் கொள்கை &amp; விதிமுறைகள்</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="emblem-ring">
+          <img src="./app_icon_512.png" alt="KP Stellar Prime App Icon" onerror="this.style.display='none'" />
+        </div>
+        <span class="version-chip">KP Stellar Prime • Version 1.1.0 (Build 6) • Android</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Feature Graphic Showcase -->
+  <section class="block" id="banner-section">
+    <div class="banner-showcase">
+      <img src="./feature_graphic_1024x500.png" alt="KP Stellar Prime: AI Astrology Feature Graphic" onerror="document.getElementById('banner-section').style.display='none'" />
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="block" id="features">
+    <div class="sec-head">
+      <span class="sec-tag en-only">Complete Professional KP Suite</span>
+      <span class="sec-tag ta-only">முழுமையான கே.பி ஜோதிடத் தொகுப்பு</span>
+      <h2 class="en-only">Everything You Need in One Precision App</h2>
+      <h2 class="ta-only">அனைத்து கே.பி ஜோதிடக் கருவிகளும் ஒரே செயலியில்</h2>
+      <p class="en-only">Designed for effortless daily consultations, deep research, and instant client-ready A4 PDF reports.</p>
+      <p class="ta-only">தினசரி ஜோதிட ஆலோசனைகள், ஆழமான ஆய்வுகள் மற்றும் அழகிய A4 வண்ண PDF அறிக்கைகளுக்காக வடிவமைக்கப்பட்டது.</p>
+    </div>
+
+    <div class="feat-grid">
+      <article class="feat-card">
+        <div class="feat-icon">★</div>
+        <h3 class="en-only">Rasi, Navamsa &amp; KP Charts</h3>
+        <h3 class="ta-only">இராசி, நவாம்சம் &amp; கே.பி கட்டம்</h3>
+        <p class="en-only">South Indian Rasi (D-1), Navamsa (D-9), and KP Bhava charts with clear degrees, retrograde markers, and Mandi.</p>
+        <p class="ta-only">துல்லியமான இராசி (D-1), நவாம்சம் (D-9) &amp; கே.பி பாவ கட்டங்கள், பாகைகள், வக்ரம் மற்றும் மாந்தி நிலைகளுடன்.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">4உ</div>
+        <h3 class="en-only">12 Placidus Cusps &amp; 4th Sub-Lord</h3>
+        <h3 class="ta-only">12 பாவ முனைகள் &amp; 4உ துல்லியம்</h3>
+        <p class="en-only">Full 10 planetary positions (including Mandi) and 12 Placidus cusps computed down to the 4th Sub-Lord (SSSS) level.</p>
+        <p class="ta-only">மாந்தி உட்பட 10 கிரக நிலைகள் மற்றும் 12 பிளாசிடஸ் பாவ ஆரம்ப முனைகள் 4-ம் உப அதிபதி (4உ) வரை துல்லிய கணிப்பு.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">◎</div>
+        <h3 class="en-only">Planet &amp; Bhava Relationships</h3>
+        <h3 class="ta-only">கிரக &amp; பாவத் தொடர்புகள் (மதி &amp; விதி)</h3>
+        <p class="en-only">Color-coded Mathi &amp; Vidhi significators with distinct Moon Dasa–Bhukti highlight, 4-step cuspal extensions, Inner/Material strength percentages, and Nadi links.</p>
+        <p class="ta-only">சந்திரன் தசா–புத்தி தனி அடையாள நிறத்துடன் மதி &amp; விதி தொடர்புகள், 4-நிலை விரிவாக்கம், அகம்/புறம் கிரக பலம் மற்றும் நாடி சேர்மானம்.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">⏳</div>
+        <h3 class="en-only">5-Level Vimshottari Dasa</h3>
+        <h3 class="ta-only">5-நிலை விம்சோத்தரி தசா புக்தி</h3>
+        <p class="en-only">Drill down from Mahadasa to Bhukti, Antara, Sookshma, and Prana with live current-period highlighting.</p>
+        <p class="ta-only">மகா தசை முதல் புக்தி, அந்தரம், சூட்சுமம் மற்றும் பிராணன் வரை நடப்பு கால ஹைலைட்டுடன் விரிவான காலவரிசை.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">☀</div>
+        <h3 class="en-only">Live Panchangam &amp; Muhurtha</h3>
+        <h3 class="ta-only">நேரடி பஞ்சாங்கம் &amp; சுப முகூர்த்தம்</h3>
+        <p class="en-only">Live running Panchangam with exact Start &amp; End times for every limb, 16-slot Gowri Panchangam, 30-day 7-purpose Muhurtha Finder, Amirtha/Visha Ghati, 30 Muhurthas, 8 Latta Doshas, Kari Naal, Soolam, Tara Balam, Hora &amp; Choghadiya.</p>
+        <p class="ta-only">அனைத்திற்கும் துல்லிய ஆரம்ப–முடிவு நேரங்களுடன் நேரடி பஞ்சாங்கம், 16-கட்ட கௌரி பஞ்சாங்கம், 30-நாள் சுப முகூர்த்த தேடல், அமிர்த/விஷ காதி, கரிநாள், சூலம், தாரா பலன், ஹோரா &amp; சௌகடியா.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">♥</div>
+        <h3 class="en-only">KP Marriage Compatibility</h3>
+        <h3 class="ta-only">திருமணப் பொருத்தம் (KP 200 + 10)</h3>
+        <p class="en-only">200-point KP Bhava Promise compatibility + Traditional 10/11 Porutham (with Nadi), Sevvai &amp; Rahu-Ketu Dosha Samyam, Papa Samyam, 20-Year Dasa Sandhi audit &amp; standalone PDF report.</p>
+        <p class="ta-only">உயர்கணித கே.பி 200 மதிப்பெண் திருமண கொடுப்பினை + மரபு 10/11 பொருத்தம் (நாடி), செவ்வாய்/ராகு–கேது தோஷ சாம்யம், பாவ சாம்யம், தசா சந்திப்பு &amp; தனி A4 PDF அறிக்கை.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">№</div>
+        <h3 class="en-only">Bilingual Numerology</h3>
+        <h3 class="ta-only">இருமொழி எண் சாஸ்திரம்</h3>
+        <p class="en-only">Tamil &amp; English Chaldean Name Numerology, Lo Shu Grid, Vedic Grid, Mobile Number check, and 45-Year Dasha cycle.</p>
+        <p class="ta-only">தமிழ் &amp; ஆங்கில பெயர் எண்கணிதம், லோ ஷூ கட்டம், வேத கட்டம், மொபைல் எண் ஆய்வு மற்றும் 45-ஆண்டு தசா பலன்.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">⌖</div>
+        <h3 class="en-only">BTR, 1–249 Horary &amp; Transits</h3>
+        <h3 class="ta-only">BTR, 1–249 பிரசன்னம் &amp; கோட்சாரம்</h3>
+        <p class="en-only">Birth Time Rectification with locked entry-time Ruling Planets (4th Sub), 1–249 KP Prasanna, and 7-Tab Natal + Transit analysis.</p>
+        <p class="ta-only">பதிவு நேர ஆளும் கிரகங்களுடன் பிறந்த நேரத் திருத்தம் (BTR), 1–249 பிரசன்னம் மற்றும் 7-தாவல் ஜாதகம் &amp; கோட்சார ஆய்வு.</p>
+      </article>
+
+      <article class="feat-card">
+        <div class="feat-icon">✦</div>
+        <h3 class="en-only">Next-Gen Free AI &amp; Branded A4 PDFs</h3>
+        <h3 class="ta-only">9 இலவச AI Engines &amp; A4 வண்ண PDF</h3>
+        <p class="en-only">Instant 100% Offline KP Pro AI with Daily Personal Pulse &amp; 12-Month Timing, optional free BYOK Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras), and 20-page color A4 horoscope PDF books (incl. Page 20 Daily Transit Analysis) plus standalone special PDFs.</p>
+        <p class="ta-only">இணையமின்றி இயங்கும் Offline AI (இன்றைய தனிப்பட்ட பலன் + 12 மாத காலவரிசை), விருப்ப இலவச சொந்த Key Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras) மற்றும் 20-பக்க A4 வண்ண ஜாதக PDF புத்தகம் (தினசரி கோச்சார ஆய்வு உட்பட) + தனி சிறப்பு PDF-கள்.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 10 Languages Section -->
+  <section class="block" id="languages">
+    <div class="lang-card">
+      <h2 class="en-only">Available in 10 Languages • 1,50,000+ Offline World Cities</h2>
+      <h2 class="ta-only">10 மொழிகளில் முழு ஆதரவு • 1,50,000+ உலகளாவிய ஊர்கள்</h2>
+      <p class="en-only">Switch seamlessly between all 10 languages inside the app — charts, tables, Dasa, Panchangam, and menus adapt instantly.</p>
+      <p class="ta-only">செயலியின் உள்ளேயே எந்த மொழியையும் உடனடியாக மாற்றலாம் — கட்டங்கள், அட்டவணைகள், தசா மற்றும் பஞ்சாங்கம் அனைத்தும் மாறும்.</p>
+      <div class="lang-pills">
+        <span class="lang-pill">தமிழ் <small>Tamil</small></span>
+        <span class="lang-pill">English</span>
+        <span class="lang-pill">हिन्दी <small>Hindi</small></span>
+        <span class="lang-pill">मराठी <small>Marathi</small></span>
+        <span class="lang-pill">ગુજરાતી <small>Gujarati</small></span>
+        <span class="lang-pill">বাংলা <small>Bengali</small></span>
+        <span class="lang-pill">తెలుగు <small>Telugu</small></span>
+        <span class="lang-pill">ಕನ್ನಡ <small>Kannada</small></span>
+        <span class="lang-pill">മലയാളം <small>Malayalam</small></span>
+        <span class="lang-pill">ਪੰਜਾਬੀ <small>Punjabi</small></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury 8-Screenshot Cosmic Showcase -->
+  <section class="block" id="screenshots">
+    <div class="ss-showcase-wrap">
+      <div class="ss-showcase-head">
+        <span class="sec-tag en-only">✦ Official App Preview • 8 Full-HD Screens</span>
+        <span class="sec-tag ta-only">✦ அதிகாரப்பூர்வ செயலி காட்சிகள் • 8 முழுமையான திரைகள்</span>
+        <h2 class="en-only">Experience KP Stellar Prime Inside Out</h2>
+        <h2 class="ta-only">KP Stellar Prime செயலியின் அழகிய 8 முக்கிய திரைகள்</h2>
+        <p class="en-only">Explore every precision module — click any screen for Full-HD zoom, or filter by category.</p>
+        <p class="ta-only">ஒவ்வொரு துல்லிய ஜோதிடப் பகுதியையும் கீழே காணுங்கள் — எந்தப் படத்தையும் தொட்டால் முழு அளவில் பெரிதாக்கிப் பார்க்கலாம்.</p>
+      </div>
+
+      <!-- Interactive Featured Spotlight Stage -->
+      <div class="ss-spotlight" id="ssSpotlight">
+        <div class="spot-phone" onclick="openLightboxIdx(currentIdx)" title="Click to open Full-HD preview">
+          <img id="spotImg" src="./screenshots/01_Home_Live_Panchangam.png" alt="Featured KP Stellar Prime Screen" />
+        </div>
+        <div class="spot-info">
+          <div class="spot-top-row">
+            <span class="spot-badge" id="spotTag">LIVE HUB</span>
+            <span class="spot-counter" id="spotCounter">Screen 01 / 08</span>
+          </div>
+          <h3 id="spotTitle">Complete Home Dashboard &amp; Live Panchangam</h3>
+          <p class="spot-desc" id="spotDesc">All 25+ professional KP tools, rotating cosmic zodiac wheel, live running Panchangam ticker, daily Muhurtha score, and 1-tap AI banner on one clean home screen.</p>
+          <ul class="spot-points" id="spotPoints">
+            <li>Live Running Panchangam &amp; 86/100 Muhurtha Score</li>
+            <li>25+ Quick-Access KP &amp; Vedic Astrology Cards</li>
+            <li>Modern &amp; Classic Home Styles (Zero Clutter)</li>
+            <li>Instant Saved Horoscope Switcher &amp; AI Banner</li>
+          </ul>
+          <div class="spot-controls">
+            <button type="button" class="spot-btn" onclick="stepSpot(-1)">‹ <span class="en-only">Prev</span><span class="ta-only">முந்தைய</span></button>
+            <button type="button" class="spot-btn" onclick="stepSpot(1)"><span class="en-only">Next</span><span class="ta-only">அடுத்த</span> ›</button>
+            <button type="button" class="spot-btn spot-btn-gold" onclick="openLightboxIdx(currentIdx)">🔍 <span class="en-only">Full-HD Zoom</span><span class="ta-only">முழு அளவில் பார்</span></button>
+            <button type="button" class="spot-btn" id="autoPlayBtn" onclick="toggleAutoPlay()">⏸ Auto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="ss-filters" role="tablist" aria-label="Filter screenshots by category">
+        <button type="button" class="ss-filter-btn active" onclick="filterScreens('all', this)"><span class="en-only">All 8 Screens</span><span class="ta-only">அனைத்தும் (8)</span></button>
+        <button type="button" class="ss-filter-btn" onclick="filterScreens('core', this)"><span class="en-only">Home &amp; Charts</span><span class="ta-only">முகப்பு &amp; கட்டம்</span></button>
+        <button type="button" class="ss-filter-btn" onclick="filterScreens('kp', this)"><span class="en-only">4U &amp; Strong Links</span><span class="ta-only">4உ &amp; தொடர்புகள்</span></button>
+        <button type="button" class="ss-filter-btn" onclick="filterScreens('analysis', this)"><span class="en-only">Strength &amp; Marriage</span><span class="ta-only">கிரக பலம் &amp; திருமணம்</span></button>
+        <button type="button" class="ss-filter-btn" onclick="filterScreens('ai', this)"><span class="en-only">AI &amp; Full Suite</span><span class="ta-only">9 AI &amp; தொகுப்பு</span></button>
+      </div>
+
+      <!-- 8 Luxury Gold-Framed Gallery Cards (4x2 Desktop / 2x4 Mobile) -->
+      <div class="ss-grid">
+        <figure class="ss-card is-active-spot" data-idx="0" data-cat="core" onclick="selectAndZoom(0)">
+          <div class="ss-card-top"><span class="ss-num">01</span><span class="ss-tag">Live Hub</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/01_Home_Live_Panchangam.png" loading="lazy" alt="Complete Home Dashboard and Live Panchangam Banner" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">Home Hub &amp; Live Panchangam</span><span class="ta-only">முழுமையான முகப்பு &amp; பஞ்சாங்கம்</span></figcaption>
+          <div class="ss-sub"><span class="en-only">25+ Tools • Live Zodiac Wheel</span><span class="ta-only">25+ கருவிகள் • நேரடி பஞ்சாங்கம்</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="1" data-cat="core" onclick="selectAndZoom(1)">
+          <div class="ss-card-top"><span class="ss-num">02</span><span class="ss-tag">KP Chart</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/02_KP_Horoscope_Chart.png" loading="lazy" alt="South Indian KP Horoscope Chart and Live Transits" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">KP Horoscope &amp; Transits</span><span class="ta-only">கே.பி ஜாதகக் கட்டம் &amp; கோட்சாரம்</span></figcaption>
+          <div class="ss-sub"><span class="en-only">South Indian Chart • Fortuna</span><span class="ta-only">தென்னிந்திய கட்டம் • பார்ச்சூனா</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="2" data-cat="kp" onclick="selectAndZoom(2)">
+          <div class="ss-card-top"><span class="ss-num">03</span><span class="ss-tag">4U Cusps</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/03_Bhava_Cusps_Planets_4U.png" loading="lazy" alt="12 Placidus Cusps and 10 Planets with Mandi up to 4th Sub-Lord" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">12 Cusps &amp; 10 Planets (4உ)</span><span class="ta-only">12 பாவ முனைகள் &amp; 10 கிரகம் (4உ)</span></figcaption>
+          <div class="ss-sub"><span class="en-only">Placidus • Mandi • 4th Sub</span><span class="ta-only">பிளாசிடஸ் • மாந்தி • 4உ வரை</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="3" data-cat="kp" onclick="selectAndZoom(3)">
+          <div class="ss-card-top"><span class="ss-num">04</span><span class="ss-tag">Vidhi/Mathi</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/04_Bhava_Relationships.png" loading="lazy" alt="Planet and Bhava Strong House Relationships" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">Planet &amp; Bhava Strong Links</span><span class="ta-only">கிரக &amp; பாவத் தொடர்புகள் (விதி/மதி)</span></figcaption>
+          <div class="ss-sub"><span class="en-only">Aligned Columns • Color Houses</span><span class="ta-only">நேர்கோட்டு வரிசை • வலுவான பாவம்</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="4" data-cat="kp" onclick="selectAndZoom(4)">
+          <div class="ss-card-top"><span class="ss-num">05</span><span class="ss-tag">Ruling 4U</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/05_Ruling_Planets_Profile.png" loading="lazy" alt="Entry-Time Ruling Planets 4th Sub-Lord and Profile" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">Ruling Planets (4உ) &amp; Profile</span><span class="ta-only">ஆளும் கிரகங்கள் &amp; ஜாதகர் விபரம்</span></figcaption>
+          <div class="ss-sub"><span class="en-only">Locked Entry RP • 1–249 Horary</span><span class="ta-only">பதிவு நேர RP • 1–249 பிரசன்னம்</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="5" data-cat="ai" onclick="selectAndZoom(5)">
+          <div class="ss-card-top"><span class="ss-num">06</span><span class="ss-tag">9 AI Suite</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/06_Complete_KP_Suite.png" loading="lazy" alt="Complete KP Suite, 9 Free AI Engines and Update-Safe SQLite Vault" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">Complete KP Suite &amp; 9 Free AI</span><span class="ta-only">முழு கே.பி தொகுப்பு &amp; 9 இலவச AI</span></figcaption>
+          <div class="ss-sub"><span class="en-only">5-Level Dasa • SQLite Vault</span><span class="ta-only">5-நிலை தசா • அழியாத Vault</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="6" data-cat="analysis" onclick="selectAndZoom(6)">
+          <div class="ss-card-top"><span class="ss-num">07</span><span class="ss-tag">Graph</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/07_Planet_Strength_Agam_Puram.png" loading="lazy" alt="Planet Strength Agam and Puram Logical and Sentimental Bar Graph" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">Agam / Puram Strength Graph</span><span class="ta-only">கிரக பலம் — அகம் / புறம் வரைபடம்</span></figcaption>
+          <div class="ss-sub"><span class="en-only">Logical &amp; Sentimental % Bars</span><span class="ta-only">புறம் &amp; அகம் 5-நிலை வண்ண கிராஃப்</span></div>
+        </figure>
+
+        <figure class="ss-card" data-idx="7" data-cat="analysis" onclick="selectAndZoom(7)">
+          <div class="ss-card-top"><span class="ss-num">08</span><span class="ss-tag">200 Marks</span></div>
+          <div class="ss-media">
+            <img src="./screenshots/08_KP_Marriage_Matching.png" loading="lazy" alt="KP 200-Point Marriage Matching and Traditional 10 Porutham" />
+            <span class="ss-zoom-hint">🔍 Zoom</span>
+          </div>
+          <figcaption class="ss-cap"><span class="en-only">KP Marriage Matching (200)</span><span class="ta-only">கே.பி திருமணப் பொருத்தம் (200)</span></figcaption>
+          <div class="ss-sub"><span class="en-only">10-Point KP + 10 Porutham PDF</span><span class="ta-only">200 மதிப்பெண் + மரபு 10 பொருத்தம்</span></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy & App Technical Support Section -->
+  <section class="block" id="support">
+    <div class="split-grid">
+      <div class="panel">
+        <h3 class="en-only">100% Local-First Privacy</h3>
+        <h3 class="ta-only">100% தனியுரிமைப் பாதுகாப்பு</h3>
+        <ul class="check-list">
+          <li class="en-only">All birth charts, names, notes, and PDFs stay 100% on your own Android device.</li>
+          <li class="ta-only">உங்கள் ஜாதகங்கள், பெயர்கள், குறிப்புகள் &amp; PDF-கள் 100% உங்கள் போனிலேயே பாதுகாப்பாகச் சேமிக்கப்படும்.</li>
+          <li class="en-only">Zero third-party ads, zero trackers, and zero personal data uploads to developer servers.</li>
+          <li class="ta-only">விளம்பரங்கள் இல்லை; எந்தத் தனிப்பட்ட தரவும் வெளி சர்வரில் சேகரிக்கப்படுவதில்லை.</li>
+          <li class="en-only">Update-safe ACID SQLite Horoscope Vault + 1-tap JSON backup &amp; restore (Documents/KPStellarPrime).</li>
+          <li class="ta-only">App Update செய்தாலும் ஜாதகங்கள் ஒருபோதும் அழியாத ACID SQLite பாதுகாப்பு + 1-Tap Backup/Restore.</li>
+          <li class="en-only">100% Offline KP Pro AI by default, with in-app Report &amp; safety filters.</li>
+          <li class="ta-only">இயல்புநிலையாக 100% Offline AI — புகார் (Report) &amp; பாதுகாப்புக் கட்டுப்பாடுகளுடன்.</li>
+        </ul>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="btn-gold" style="padding:10px 18px;font-size:13.5px;" href="./privacy_policy.html">
+            <span class="en-only">Read Privacy Policy →</span>
+            <span class="ta-only">தனியுரிமைக் கொள்கை →</span>
+          </a>
+          <a class="copy-btn" style="padding:10px 14px;font-size:13px;border-radius:12px;" href="./data_deletion.html">
+            <span class="en-only">Data Safety &amp; Deletion</span>
+            <span class="ta-only">தரவு பாதுகாப்பு &amp; நீக்கம்</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>App Technical Support</h3>
+        <p style="font-size:13.8px;color:var(--muted);margin-bottom:14px;">
+          <span class="en-only">Need help with installation, chart backup/restore, PDF printing, or app feedback? Reach our official technical support directly:</span>
+          <span class="ta-only">செயலி பயன்பாடு, ஜாதக காப்பு/மீட்டமைப்பு, PDF அச்சு அல்லது தொழில்நுட்ப உதவிக்கு நேரடியாகத் தொடர்பு கொள்ளுங்கள்:</span>
+        </p>
+
+        <div class="contact-row">
+          <div class="contact-main">
+            <div class="contact-badge">☎</div>
+            <div class="contact-info">
+              <small>Business Support Phone</small>
+              <a href="tel:+917639516779">+91 76395 16779</a>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('+91 76395 16779', this)">Copy</button>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-main">
+            <div class="contact-badge">✉</div>
+            <div class="contact-info">
+              <small>Support Email</small>
+              <a href="mailto:kpstellarprime@gmail.com">kpstellarprime@gmail.com</a>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" onclick="copyText('kpstellarprime@gmail.com', this)">Copy</button>
+        </div>
+
+        <p style="font-size:12px;color:var(--muted);margin-top:8px;">
+          <strong>Package ID:</strong> <code>com.kpstellarprime.astrology</code>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Footer (Strictly Zero Social Media Links) -->
+  <footer>
+    <div class="footer-inner">
+      <strong style="font-size:17px;color:#fff;">KP Stellar Prime: AI Astrology</strong>
+      <div class="footer-links">
+        <a href="./privacy_policy.html"><span class="en-only">Privacy Policy</span><span class="ta-only">தனியுரிமைக் கொள்கை</span></a>
+        <a href="./terms.html"><span class="en-only">Terms &amp; Disclaimer</span><span class="ta-only">விதிமுறைகள் &amp; மறுதலிப்பு</span></a>
+        <a href="./data_deletion.html"><span class="en-only">Data Safety &amp; Deletion</span><span class="ta-only">தரவு பாதுகாப்பு &amp; நீக்கம்</span></a>
+      </div>
+      <p class="disclaimer-line">
+        <span class="en-only">Note: Astrology is for traditional, educational, and personal guidance purposes only.</span>
+        <span class="ta-only">குறிப்பு: ஜோதிடம் பாரம்பரிய கல்வி மற்றும் தனிப்பட்ட வழிகாட்டுதலுக்கு மட்டுமே.</span>
+      </p>
+      <p class="copy-line">
+        <span class="en-only">© 2026 KP Stellar Prime - All Rights Reserved</span>
+        <span class="ta-only">© 2026 KP Stellar Prime - அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Screenshot Lightbox (All 8 Screens) -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">✕</button>
+    <div class="lightbox-stage" onclick="event.stopPropagation()">
+      <button type="button" class="lightbox-nav" aria-label="Previous screenshot" onclick="stepLightbox(-1)">‹</button>
+      <img id="lightboxImg" src="" alt="Screenshot Preview" />
+      <button type="button" class="lightbox-nav" aria-label="Next screenshot" onclick="stepLightbox(1)">›</button>
+    </div>
+    <div class="lightbox-meta" onclick="event.stopPropagation()">
+      <span id="lightboxCount">1 / 8</span>
+      <strong id="lightboxCap"></strong>
+    </div>
+    <div class="lightbox-thumbs" id="lightboxThumbs" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <script>
+    var GALLERY = [
+      {
+        src: './screenshots/01_Home_Live_Panchangam.png',
+        tag: 'LIVE HUB',
+        en: 'Complete Home Dashboard & Live Panchangam',
+        ta: 'முழுமையான முகப்பு & நேரடி பஞ்சாங்கம்',
+        descEn: 'All 25+ professional KP modules, rotating cosmic zodiac wheel, live running Panchangam ticker, daily Muhurtha score, and 1-tap AI banner on one clean home screen.',
+        descTa: '25+ கே.பி ஜோதிடக் கருவிகள், சுழலும் ராசி சக்கரம், நேரடி ஓடும் பஞ்சாங்கம், இன்றைய முகூர்த்த பலம் மற்றும் AI பேனர் அனைத்தும் ஒரே முகப்பில்.',
+        ptsEn: ['Live Running Panchangam & 86/100 Muhurtha Score', '25+ Quick-Access KP & Vedic Astrology Cards', 'Modern & Classic Home Styles (Zero Clutter)', 'Instant Saved Horoscope Switcher & AI Banner'],
+        ptsTa: ['நேரடி பஞ்சாங்கம் & 86/100 சுப முகூர்த்த பலம்', '25+ விரைவு கே.பி & மரபு ஜோதிடக் கருவிகள்', 'நவீன & பாரம்பரிய முகப்பு பாணி மாற்றி', 'சேமித்த ஜாதக விரைவு மாற்றி & AI பேனர்']
+      },
+      {
+        src: './screenshots/02_KP_Horoscope_Chart.png',
+        tag: 'KP CHART',
+        en: 'South Indian KP Horoscope Chart & Live Transits',
+        ta: 'கே.பி ஜாதகக் கட்டம் & கோட்சார ஆய்வு',
+        descEn: 'Crisp South Indian KP Bhava chart showing all 12 Placidus cusps, retrograde & Mandi markers, Fortuna, Moon & Lagna progression, and instant +/-1 min birth-time controls.',
+        descTa: '12 பிளாசிடஸ் பாவ முனைகள், வக்ரம் & மாந்தி குறியீடுகள், பார்ச்சூனா, சந்திரன்/லக்ன நகர்வு மற்றும் +/-1 நிமிட திருத்தத்துடன் கூடிய தென்னிந்திய கே.பி கட்டம்.',
+        ptsEn: ['12 Bhava Cusps & 10 Planets with Mandi', 'Interactive Live Transit & Quick Birth Adjust', 'Fortuna, Moon Progress & Lagna Progress', 'Full Lagna Cusp Breakdown up to 4th Sub (4உ)'],
+        ptsTa: ['12 பாவ முனைகள் & மாந்தியுடன் 10 கிரகங்கள்', 'நேரடி கோட்சாரம் & விரைவு பிறப்பு நேரத் திருத்தம்', 'பார்ச்சூனா, சந்திரன் & லக்ன நகர்வு', 'லக்ன 4-ம் உப அதிபதி (4உ) முழு விபரம்']
+      },
+      {
+        src: './screenshots/03_Bhava_Cusps_Planets_4U.png',
+        tag: '4U CUSPS',
+        en: '12 Placidus Bhava Cusps & 10 Planets (up to 4th Sub)',
+        ta: '12 பாவ முனைகள் & 10 கிரக நிலைகள் (4உ வரை)',
+        descEn: 'Complete side-by-side astronomical tables displaying Sign, Star (Pada), Sign Lord, Star Lord, Sub-Lord, Sub-Sub, 3rd Sub, and 4th Sub-Lord for all 12 cusps and 10 planets.',
+        descTa: '12 பாவ முனைகள் மற்றும் மாந்தி உட்பட 10 கிரகங்களின் ராசி, நட்சத்திர பாதம் மற்றும் ரா.அ முதல் 4உ வரை அனைத்து அதிபதிகளும் ஒரே திரையில்.',
+        ptsEn: ['All 12 Placidus Bhava Cusps up to 4உ', 'All 10 Planets including Retrograde & Mandi', 'Color-Coded Sub-Lord & Sub-Sub Highlights', 'High-Precision Offline Astronomical Engine'],
+        ptsTa: ['12 பிளாசிடஸ் பாவ ஆரம்ப முனைகள் (4உ வரை)', 'வக்ர நிலை & மாந்தி உட்பட 10 கிரகங்கள்', 'உ.அ & உ.உ வண்ண அடையாள ஹைலைட்', '100% இணையமற்ற உயர்கணித வானியல் துல்லியம்']
+      },
+      {
+        src: './screenshots/04_Bhava_Relationships.png',
+        tag: 'VIDHI / MATHI',
+        en: 'Planet & Bhava Strong House Significations',
+        ta: 'கிரக & பாவத் தொடர்புகள் (விதி / மதி)',
+        descEn: 'Crystal-clear straight-column KP Vidhi (12 Bhava) and Mathi (9 Planet) strong house relationships with color-coded 8/12 indicators and distinct Moon Dasa–Bhukti highlight.',
+        descTa: 'நேர்கோட்டு நெடுவரிசைகளுடன் 12 பாவ விதி (கொடுப்பினை) & 9 கிரக மதி தொடர்புகள், 8/12 வண்ணக் குறியீடு மற்றும் சந்திரன் தனி அடையாள நிறம்.',
+        ptsEn: ['Exact Strong House Significations (Sub / Star / SS)', 'Crisp Left-Aligned Columns with Grid Dividers', 'Distinct Moon Dasa–Bhukti Row Highlight', 'Tap Any Planet or Bhava for Instant Breakdown'],
+        ptsTa: ['துல்லியமான வலுவான பாவத் தொடர்பு விதிகள்', 'முன்பின் போகாத நேர்கோட்டு அட்டவணை வடிவம்', 'சந்திரன் தசா–புத்தி வரிசைக்குத் தனி நிறம்', 'எந்த பாவத்தையும் தொட்டால் உடனடி பலன்']
+      },
+      {
+        src: './screenshots/05_Ruling_Planets_Profile.png',
+        tag: 'RULING 4U',
+        en: 'Entry-Time Ruling Planets (4th Sub) & Profile',
+        ta: 'ஆளும் கிரகங்கள் (4உ) & ஜாதகர் முழு விபரம்',
+        descEn: 'Locked entry-time Ruling Planets (Lagna & Moon up to 4th Sub-Lord), 1–249 KP Horary Prasanna support, Panchangam birth details, and 1-tap Chart & PDF shortcuts.',
+        descTa: 'பதிவு நேர ஆளும் கிரகங்கள் (லக்னம் & சந்திரன் 4உ வரை), 1–249 கே.பி பிரசன்னம், தமிழ் வருட/மாத பிறப்பு விபரம் மற்றும் உடனடி PDF வசதி.',
+        ptsEn: ['Locked Entry-Time Ruling Planets up to 4உ', 'Built-In 1–249 KP Horary (Prasanna) Engine', 'Tamil Year, Month, Day & Birth Coordinates', '1-Tap Rasi, KP Chart & A4 PDF Shortcuts'],
+        ptsTa: ['பதிவு நேர ஆளும் கிரகங்கள் (4உ துல்லியம்)', '1–249 கே.பி பிரசன்னம் (Horary) வசதி', 'தமிழ் வருடம், மாதம் & முழு பிறப்பு விபரம்', 'ராசி, கே.பி கட்டம் & PDF விரைவுப் பொத்தான்கள்']
+      },
+      {
+        src: './screenshots/06_Complete_KP_Suite.png',
+        tag: '9 AI SUITE',
+        en: 'Complete KP Suite, 9 Free AI Engines & SQLite Vault',
+        ta: 'முழு கே.பி தொகுப்பு, 9 இலவச AI & அழியாத Vault',
+        descEn: 'Everything unlocked in one clean ad-free app: 5-Level Vimshottari Dasa, Bilingual Numerology, 100% Offline KP Pro AI + 8 free BYOK Frontier AI engines, 20-page A4 horoscope PDF (with Daily Transit Analysis) & Update-Safe SQLite Vault.',
+        descTa: '5-நிலை விம்சோத்தரி தசா புக்தி, இருமொழி எண்கணிதம், 100% Offline AI + 8 இலவச சொந்த Key AI, 20-பக்க A4 வண்ண ஜாதக PDF (கோச்சார ஆய்வு உட்பட) & அழியாத SQLite ஜாதக சேமிப்பு.',
+        ptsEn: ['5-Level Vimshottari Dasa (Maha to Prana)', '9 Free AI Engines (Offline + Optional BYOK)', 'Update-Safe ACID SQLite Horoscope Vault', '1,50,000+ Offline World Cities • 10 Languages'],
+        ptsTa: ['5-நிலை விம்சோத்தரி தசா முதல் பிராணம் வரை', '9 இலவச AI Engines (Offline + BYOK)', 'App Update செய்தாலும் அழியாத SQLite Vault', '1,50,000+ உலக ஊர்கள் • 10 மொழிகள்']
+      },
+      {
+        src: './screenshots/07_Planet_Strength_Agam_Puram.png',
+        tag: 'AGAM / PURAM',
+        en: 'Planet Strength — Agam & Puram Color Graphs',
+        ta: 'கிரக பலம் — அகம் / புறம் வண்ண வரைபடம்',
+        descEn: 'Visual 5-tier color bar graphs comparing Logical/Material Life (புற வாழ்க்கை) vs Sentimental/Inner Life (அக வாழ்க்கை) for all 9 planets alongside a Dasa-ordered dual comparison table.',
+        descTa: '9 கிரகங்களின் புற வாழ்க்கை (பொருள் சார்ந்தது) மற்றும் அக வாழ்க்கை (உணர்வு சார்ந்தது) பலத்தை 5-நிலை வண்ண செங்குத்து வரைபடம் & தசா வரிசை அட்டவணையில் காணலாம்.',
+        ptsEn: ['Logical (Puram) & Sentimental (Agam) Averages', 'Exact 5-Tier Color Scale (71–100% to 0–10%)', 'Ascending Vertical Bar Charts for All 9 Planets', 'Dasa-Order Side-by-Side Dual Comparison Bars'],
+        ptsTa: ['புறம் & அகம் சராசரி பலம் (Rule 5)', '5-நிலை வண்ண அளவுகோல் (பச்சை முதல் சிவப்பு)', '9 கிரக ஏறுவரிசை செங்குத்து வரைபடங்கள்', 'தசா வரிசை இருபக்க ஒப்பீட்டு அட்டவணை']
+      },
+      {
+        src: './screenshots/08_KP_Marriage_Matching.png',
+        tag: '200 MARKS',
+        en: 'KP 200-Point Marriage Matching & 10 Porutham',
+        ta: 'கே.பி திருமணப் பொருத்தம் (200 மதிப்பெண் + 10 பொருத்தம்)',
+        descEn: 'Full 10-point KP Bhava Promise marriage scoring (out of 200 marks) with Favorable & Adverse planet deductions, Lagna/Rasi match, Traditional 10 Porutham matrix, Dasa check & A4 PDF export.',
+        descTa: '10 அம்ச கே.பி பாவ கொடுப்பினை 200 மதிப்பெண் ஆய்வு (சாதக/பாதக கிரகக் கணக்கு), லக்ன/ராசி பொருத்தம், மரபு 10 பொருத்தம், நடப்பு தசா-புத்தி & A4 PDF அறிக்கை.',
+        ptsEn: ['Complete 10-Row KP 200-Point Promise Table', 'Traditional Tamil 10 Porutham Check Matrix', 'Boy × Girl Running Dasa-Bhukti Compatibility', 'Instant Standalone Marriage A4 Color PDF'],
+        ptsTa: ['10-வரி கே.பி 200 மதிப்பெண் முழு அட்டவணை', 'மரபு ஜோதிட 10 பொருத்தப் பட்டியல்', 'ஆண் × பெண் நடப்பு தசா-புத்தி ஒப்பீடு', 'தனி திருமணப் பொருத்த A4 வண்ண PDF']
+      }
+    ];
+    var currentIdx = 0;
+    var autoTimer = null;
+    var autoPlaying = true;
+    var touchStartX = 0;
+
+    function buildThumbs() {
+      var wrap = document.getElementById('lightboxThumbs');
+      if (!wrap) return;
+      wrap.innerHTML = '';
+      for (var i = 0; i < GALLERY.length; i++) {
+        var img = document.createElement('img');
+        img.src = GALLERY[i].src;
+        img.alt = GALLERY[i].en;
+        img.className = 'lb-thumb' + (i === currentIdx ? ' active' : '');
+        img.setAttribute('data-tidx', i);
+        img.onclick = function () { openLightboxIdx(parseInt(this.getAttribute('data-tidx'), 10)); };
+        wrap.appendChild(img);
+      }
+    }
+
+    function renderSpotlight() {
+      var item = GALLERY[currentIdx];
+      var isTa = document.body.classList.contains('lang-ta');
+      document.getElementById('spotImg').src = item.src;
+      document.getElementById('spotTag').textContent = item.tag;
+      document.getElementById('spotCounter').textContent = (isTa ? 'திரை ' : 'Screen ') + String(currentIdx + 1).padStart(2, '0') + ' / 0' + GALLERY.length;
+      document.getElementById('spotTitle').textContent = isTa ? item.ta : item.en;
+      document.getElementById('spotDesc').textContent = isTa ? item.descTa : item.descEn;
+      var pts = isTa ? item.ptsTa : item.ptsEn;
+      var ul = document.getElementById('spotPoints');
+      ul.innerHTML = '';
+      for (var i = 0; i < pts.length; i++) {
+        var li = document.createElement('li');
+        li.textContent = pts[i];
+        ul.appendChild(li);
+      }
+      var cards = document.querySelectorAll('.ss-card');
+      cards.forEach(function (c) {
+        c.classList.toggle('is-active-spot', parseInt(c.getAttribute('data-idx'), 10) === currentIdx);
+      });
+    }
+
+    function stepSpot(delta) {
+      currentIdx = (currentIdx + delta + GALLERY.length) % GALLERY.length;
+      renderSpotlight();
+    }
+
+    function selectAndZoom(idx) {
+      currentIdx = idx;
+      renderSpotlight();
+      openLightboxIdx(idx);
+    }
+
+    function filterScreens(cat, btn) {
+      document.querySelectorAll('.ss-filter-btn').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var firstVisible = -1;
+      document.querySelectorAll('.ss-card').forEach(function (card) {
+        var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.classList.toggle('is-hidden', !show);
+        if (show && firstVisible < 0) firstVisible = parseInt(card.getAttribute('data-idx'), 10);
+      });
+      if (firstVisible >= 0) {
+        currentIdx = firstVisible;
+        renderSpotlight();
+      }
+    }
+
+    function startAutoPlay() {
+      stopAutoPlay();
+      autoTimer = setInterval(function () {
+        if (!document.getElementById('lightbox').classList.contains('open')) stepSpot(1);
+      }, 4800);
+    }
+    function stopAutoPlay() {
+      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+    }
+    function toggleAutoPlay() {
+      autoPlaying = !autoPlaying;
+      var btn = document.getElementById('autoPlayBtn');
+      if (autoPlaying) { btn.textContent = '⏸ Auto'; startAutoPlay(); }
+      else { btn.textContent = '▶ Auto'; stopAutoPlay(); }
+    }
+
+    function setLang(lang) {
+      document.body.classList.remove('lang-en', 'lang-ta');
+      document.body.classList.add('lang-' + lang);
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnTa').classList.toggle('active', lang === 'ta');
+      renderSpotlight();
+      if (document.getElementById('lightbox').classList.contains('open')) renderLightbox();
+    }
+    function copyText(val, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(function () {
+          var prev = btn.textContent;
+          btn.textContent = 'Copied ✔';
+          setTimeout(function () { btn.textContent = prev; }, 1600);
+        });
+      }
+    }
+    function renderLightbox() {
+      var item = GALLERY[currentIdx];
+      var isTa = document.body.classList.contains('lang-ta');
+      document.getElementById('lightboxImg').src = item.src;
+      document.getElementById('lightboxCount').textContent = (currentIdx + 1) + ' / ' + GALLERY.length;
+      document.getElementById('lightboxCap').textContent = isTa ? item.ta : item.en;
+      document.querySelectorAll('.lb-thumb').forEach(function (t) {
+        t.classList.toggle('active', parseInt(t.getAttribute('data-tidx'), 10) === currentIdx);
+      });
+    }
+    function openLightboxIdx(idx) {
+      currentIdx = (idx + GALLERY.length) % GALLERY.length;
+      renderSpotlight();
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function stepLightbox(delta) {
+      currentIdx = (currentIdx + delta + GALLERY.length) % GALLERY.length;
+      renderSpotlight();
+      renderLightbox();
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    document.addEventListener('keydown', function (e) {
+      if (!document.getElementById('lightbox').classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+    document.getElementById('lightbox').addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    document.getElementById('lightbox').addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) > 45) stepLightbox(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    buildThumbs();
+    renderSpotlight();
+    startAutoPlay();
+  </script>
+</body>
+</html>
