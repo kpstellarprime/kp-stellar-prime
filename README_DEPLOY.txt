@@ -1,23 +1,37 @@
 ======================================================================
   KP Stellar Prime: AI Astrology — Official Play Store Website Pack
-  Package ID: com.kpstellarprime.astrology | Version 1.1.0 (Build 6)
+  Package ID: com.kpstellarprime.astrology | Version 1.1.1 (Build 7)
 ======================================================================
 
 INCLUDED IN THIS READY-TO-DEPLOY FOLDER (Website_Upload_Ready):
-  - index.html                      (Official Bilingual EN/Tamil Website with Luxury 8-Screen Showcase)
-  - privacy_policy.html             (Google Play Compliant Privacy Policy — EN & Tamil)
-  - terms.html                      (Terms of Use & Astrology Disclaimer — EN & Tamil)
-  - data_deletion.html              (Google Play Data Safety & Local Data Deletion Guide)
+  - index.html                      (Official Bilingual EN/Tamil Website with Edge-to-Edge 8-Screen Showcase)
+  - privacy_policy.html             (Google Play Compliant Privacy Policy — EN & Tamil, v1.1.1)
+  - terms.html                      (Terms of Use & Astrology Disclaimer — EN & Tamil, v1.1.1)
+  - data_deletion.html              (Google Play Data Safety & Local Data Deletion Guide, v1.1.1)
   - 404.html                        (Clean Redirect Page)
   - manifest.json                   (Web App Manifest)
   - robots.txt                      (Search Engine Indexing)
   - .nojekyll                       (Ensures GitHub Pages serves every asset directly)
   - app_icon_512.png                (512x512 App Logo & Favicon)
   - feature_graphic_1024x500.png    (1024x500 Feature Banner & Social Preview)
-  - screenshots/01..08_*.png        (All 8 Full-HD 1080x1920 App Screenshots)
+  - screenshots/01..08_*.png        (All 8 Edge-to-Edge Full-HD 1080x1920 App Screenshots)
 
 ----------------------------------------------------------------------
-OPTION A — FREE GITHUB PAGES (2 MINUTES, PERMANENT HTTPS URL)
+HOW TO UPDATE YOUR EXISTING GITHUB PAGES WEBSITE (1 MINUTE!)
+----------------------------------------------------------------------
+1. Open your existing GitHub repository (e.g. github.com/<username>/kp-stellar-prime).
+2. Click "Add file" -> "Upload files".
+3. Drag & drop the updated root files from Website_Upload_Ready:
+     index.html, privacy_policy.html, terms.html, data_deletion.html, README_DEPLOY.txt
+   -> Click "Commit changes" (GitHub automatically overwrites the old files).
+4. Next, open the "screenshots" folder inside your GitHub repository ->
+   Click "Add file" -> "Upload files" -> Drag & drop ALL 8 PNGs from
+   Website_Upload_Ready\screenshots\ (01..08) -> Click "Commit changes".
+5. Wait 60 seconds and hard-refresh your site (Ctrl+F5) — your live site
+   and all 8 Edge-to-Edge HD screenshots are updated immediately!
+
+----------------------------------------------------------------------
+OPTION A — NEW FREE GITHUB PAGES REPO (2 MINUTES, PERMANENT HTTPS URL)
 ----------------------------------------------------------------------
 1. Go to https://github.com -> Click "+" -> New repository.
 2. Repository name: kp-stellar-prime  |  Visibility: Public  -> Create repository.

@@ -27,9 +27,9 @@
     "name": "KP Stellar Prime: AI Astrology",
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Android 8.0+",
-    "softwareVersion": "1.1.0",
+    "softwareVersion": "1.1.1",
     "inLanguage": ["ta", "en", "hi", "mr", "gu", "bn", "te", "kn", "ml", "pa"],
-    "description": "Precision Krishnamurti Paddhati (KP) Stellar Astrology Android app featuring 12 Placidus Bhava Cusps up to 4th Sub-Lord, Mandi, Planet & Bhava Relationships, Agam/Puram Strength Graphs, KP 200-Point Marriage Matching + 11 Porutham & Sevvai/Dasa Sandhi Dosha Audit, 5-Level Vimshottari Dasa, Sunrise-Exact Start/End Panchangam, 16-Slot Gowri & 30-Day Purpose Muhurtha Finder, 7-Varga Shadbala & 337 Ashtakavarga, Numerology, 9 Free AI Engines, Update-Safe SQLite Vault, and 20-Page Full-Color A4 PDF Reports with Daily Transit Analysis.",
+    "description": "Precision Krishnamurti Paddhati (KP) Stellar Astrology Android app featuring 12 Placidus Bhava Cusps up to 4th Sub-Lord, Mandi, 100% Exact Planet & Bhava Strong-House Relationships, Agam/Puram Strength Graphs, KP 200-Point Marriage Matching + 11 Porutham & Sevvai/Dasa Sandhi Dosha Audit, 5-Level Vimshottari Dasa, Sunrise-Exact Start/End Panchangam, 16-Slot Gowri & 30-Day Purpose Muhurtha Finder, 7-Varga Shadbala & 337 Ashtakavarga, Numerology, 9 Free AI Engines, Update-Safe SQLite Vault, and Crisp 21-Page Full-Color A4 PDF Booklet (Dasa + Bhukti + 243 Antharams + Daily Transit Analysis).",
     "publisher": {
       "@type": "Organization",
       "name": "KP Stellar Prime",
@@ -491,25 +491,25 @@
       margin: 0 auto;
     }
 
-    /* Interactive Spotlight Featured Stage */
+    /* Interactive Spotlight Featured Stage (Edge-to-Edge Clarity!) */
     .ss-spotlight {
       display: grid;
-      grid-template-columns: 290px 1fr;
+      grid-template-columns: 350px 1fr;
       gap: 28px;
       align-items: center;
-      background: rgba(2, 22, 17, 0.62);
-      border: 1.4px solid rgba(243, 220, 146, 0.45);
+      background: rgba(2, 22, 17, 0.68);
+      border: 1.5px solid rgba(243, 220, 146, 0.52);
       border-radius: 22px;
-      padding: 22px 26px;
+      padding: 20px 24px;
       margin-bottom: 24px;
       backdrop-filter: blur(8px);
     }
     .spot-phone {
       position: relative;
-      border-radius: 20px;
-      padding: 6px;
+      border-radius: 18px;
+      padding: 4px;
       background: linear-gradient(145deg, #F6E299, #C89B1E, #7A5A0B);
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.48), 0 0 28px rgba(212, 166, 42, 0.24);
+      box-shadow: 0 20px 46px rgba(0, 0, 0, 0.52), 0 0 32px rgba(212, 166, 42, 0.28);
       cursor: pointer;
       transition: transform 0.25s;
     }
@@ -519,7 +519,7 @@
       width: 100%;
       aspect-ratio: 9 / 16;
       object-fit: cover;
-      border-radius: 15px;
+      border-radius: 14px;
       background: #021C16;
     }
     .spot-info { color: #FFFFFF; }
@@ -633,27 +633,29 @@
       box-shadow: 0 4px 14px rgba(212, 166, 42, 0.35);
     }
 
-    /* 8-Screenshot Luxury Gallery Grid (4x2 Desktop / 2x4 Mobile) */
+    /* 8-Screenshot Luxury Edge-to-Edge Gallery Grid (4x2 Desktop / 2x4 Mobile) */
     .ss-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+      gap: 14px;
     }
     @media (max-width: 960px) {
-      .ss-spotlight { grid-template-columns: 1fr; text-align: center; padding: 18px 16px; }
-      .spot-phone { max-width: 240px; margin: 0 auto; }
+      #screenshots.block { padding-left: 4px; padding-right: 4px; }
+      .ss-showcase-wrap { padding: 20px 8px 20px; border-radius: 18px; }
+      .ss-spotlight { grid-template-columns: 1fr; text-align: center; padding: 14px 10px; gap: 16px; }
+      .spot-phone { max-width: 360px; width: 100%; margin: 0 auto; padding: 3.5px; }
       .spot-top-row, .spot-controls { justify-content: center; }
       .spot-points { text-align: left; }
-      .ss-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .ss-showcase-wrap { padding: 24px 14px 22px; border-radius: 20px; }
+      .ss-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .ss-card { padding: 4px 4px 10px; border-radius: 14px; }
     }
     .ss-card {
       position: relative;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.11), rgba(2, 22, 17, 0.85));
-      border: 1.4px solid rgba(212, 166, 42, 0.48);
-      border-radius: 18px;
-      padding: 8px 8px 12px;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.11), rgba(2, 22, 17, 0.88));
+      border: 1.4px solid rgba(212, 166, 42, 0.52);
+      border-radius: 16px;
+      padding: 5px 5px 11px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
       cursor: pointer;
       transition: transform 0.24s cubic-bezier(.2,.8,.2,1), box-shadow 0.24s, border-color 0.24s;
     }
@@ -895,11 +897,11 @@
       max-width: 96vw;
     }
     .lightbox img {
-      max-height: 84vh;
-      max-width: 82vw;
-      border-radius: 16px;
+      max-height: 90vh;
+      max-width: 94vw;
+      border-radius: 14px;
       border: 2px solid var(--gold-500);
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
     }
     .lightbox-nav {
       border: 1.5px solid var(--gold-300);
@@ -1048,7 +1050,7 @@
         <div class="emblem-ring">
           <img src="./app_icon_512.png" alt="KP Stellar Prime App Icon" onerror="this.style.display='none'" />
         </div>
-        <span class="version-chip">KP Stellar Prime • Version 1.1.0 (Build 6) • Android</span>
+        <span class="version-chip">KP Stellar Prime • Version 1.1.1 (Build 7) • Android</span>
       </div>
     </div>
   </header>
@@ -1140,8 +1142,8 @@
         <div class="feat-icon">✦</div>
         <h3 class="en-only">Next-Gen Free AI &amp; Branded A4 PDFs</h3>
         <h3 class="ta-only">9 இலவச AI Engines &amp; A4 வண்ண PDF</h3>
-        <p class="en-only">Instant 100% Offline KP Pro AI with Daily Personal Pulse &amp; 12-Month Timing, optional free BYOK Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras), and 20-page color A4 horoscope PDF books (incl. Page 20 Daily Transit Analysis) plus standalone special PDFs.</p>
-        <p class="ta-only">இணையமின்றி இயங்கும் Offline AI (இன்றைய தனிப்பட்ட பலன் + 12 மாத காலவரிசை), விருப்ப இலவச சொந்த Key Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras) மற்றும் 20-பக்க A4 வண்ண ஜாதக PDF புத்தகம் (தினசரி கோச்சார ஆய்வு உட்பட) + தனி சிறப்பு PDF-கள்.</p>
+        <p class="en-only">Instant 100% Offline KP Pro AI with Daily Personal Pulse &amp; 12-Month Timing, optional free BYOK Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras), and crisp 21-page zero-empty-space color A4 horoscope PDF booklets (with 120-Yr Dasa × Bhukti, 243 Antharams across 3 Mahadasas &amp; Page 21 Daily Transit Analysis) plus standalone special PDFs.</p>
+        <p class="ta-only">இணையமின்றி இயங்கும் Offline AI (இன்றைய தனிப்பட்ட பலன் + 12 மாத காலவரிசை), விருப்ப இலவச சொந்த Key Frontier AI (Gemini, NVIDIA NIM, Groq, OpenRouter, SambaNova, Mistral, Cohere, Cerebras) மற்றும் காலி இடமில்லாத தெளிவான 21-பக்க A4 வண்ண ஜாதக PDF புத்தகம் (தசா + புத்தி + 243 அந்தரங்கள் &amp; பக்கம் 21 தினசரி கோச்சார ஆய்வு) + தனி சிறப்பு PDF-கள்.</p>
       </article>
     </div>
   </section>
@@ -1417,8 +1419,8 @@
         tag: 'KP CHART',
         en: 'South Indian KP Horoscope Chart & Live Transits',
         ta: 'கே.பி ஜாதகக் கட்டம் & கோட்சார ஆய்வு',
-        descEn: 'Crisp South Indian KP Bhava chart showing all 12 Placidus cusps, retrograde & Mandi markers, Fortuna, Moon & Lagna progression, and instant +/-1 min birth-time controls.',
-        descTa: '12 பிளாசிடஸ் பாவ முனைகள், வக்ரம் & மாந்தி குறியீடுகள், பார்ச்சூனா, சந்திரன்/லக்ன நகர்வு மற்றும் +/-1 நிமிட திருத்தத்துடன் கூடிய தென்னிந்திய கே.பி கட்டம்.',
+        descEn: 'Crisp South Indian KP Bhava chart with Fortuna, Moon & Lagna progression positioned neatly below the chart, all 12 Placidus cusps, retrograde & Mandi markers, and instant +/-1 min birth-time controls.',
+        descTa: '12 பிளாசிடஸ் பாவ முனைகள், வக்ரம் & மாந்தி குறியீடுகள், கே.பி கட்டத்தின் கீழ் பார்ச்சூனா, சந்திரன்/லக்ன நகர்வு மற்றும் +/-1 நிமிட திருத்தத்துடன் கூடிய தென்னிந்திய கே.பி கட்டம்.',
         ptsEn: ['12 Bhava Cusps & 10 Planets with Mandi', 'Interactive Live Transit & Quick Birth Adjust', 'Fortuna, Moon Progress & Lagna Progress', 'Full Lagna Cusp Breakdown up to 4th Sub (4உ)'],
         ptsTa: ['12 பாவ முனைகள் & மாந்தியுடன் 10 கிரகங்கள்', 'நேரடி கோட்சாரம் & விரைவு பிறப்பு நேரத் திருத்தம்', 'பார்ச்சூனா, சந்திரன் & லக்ன நகர்வு', 'லக்ன 4-ம் உப அதிபதி (4உ) முழு விபரம்']
       },
@@ -1457,8 +1459,8 @@
         tag: '9 AI SUITE',
         en: 'Complete KP Suite, 9 Free AI Engines & SQLite Vault',
         ta: 'முழு கே.பி தொகுப்பு, 9 இலவச AI & அழியாத Vault',
-        descEn: 'Everything unlocked in one clean ad-free app: 5-Level Vimshottari Dasa, Bilingual Numerology, 100% Offline KP Pro AI + 8 free BYOK Frontier AI engines, 20-page A4 horoscope PDF (with Daily Transit Analysis) & Update-Safe SQLite Vault.',
-        descTa: '5-நிலை விம்சோத்தரி தசா புக்தி, இருமொழி எண்கணிதம், 100% Offline AI + 8 இலவச சொந்த Key AI, 20-பக்க A4 வண்ண ஜாதக PDF (கோச்சார ஆய்வு உட்பட) & அழியாத SQLite ஜாதக சேமிப்பு.',
+        descEn: 'Everything unlocked in one clean ad-free app: 100% Exact KP Strong-House Engine, 5-Level Vimshottari Dasa, Bilingual Numerology, 100% Offline KP Pro AI + 8 free BYOK Frontier AI engines, 21-page A4 horoscope PDF (with Dasa/Bhukti/243 Antharams & Daily Transit Analysis) & Update-Safe SQLite Vault.',
+        descTa: '100% துல்லிய கே.பி தொடர்பு கணிப்பு, 5-நிலை விம்சோத்தரி தசா புக்தி, இருமொழி எண்கணிதம், 100% Offline AI + 8 இலவச சொந்த Key AI, 21-பக்க A4 வண்ண ஜாதக PDF (தசா/புத்தி/243 அந்தரம் & தினசரி கோச்சார ஆய்வு) & அழியாத SQLite ஜாதக சேமிப்பு.',
         ptsEn: ['5-Level Vimshottari Dasa (Maha to Prana)', '9 Free AI Engines (Offline + Optional BYOK)', 'Update-Safe ACID SQLite Horoscope Vault', '1,50,000+ Offline World Cities • 10 Languages'],
         ptsTa: ['5-நிலை விம்சோத்தரி தசா முதல் பிராணம் வரை', '9 இலவச AI Engines (Offline + BYOK)', 'App Update செய்தாலும் அழியாத SQLite Vault', '1,50,000+ உலக ஊர்கள் • 10 மொழிகள்']
       },
